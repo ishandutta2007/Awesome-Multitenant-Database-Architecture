@@ -1,4 +1,12 @@
-# Awesome-Multitenant-Database-Architecture
+![Awesome Multitenant Database Architecture](./assets/banner.svg)
+
+<p align="left">
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+<a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🗄️ Awesome-Multitenant-Database-Architecture
 
 ## Top Multitenant Database Architecture Ecosystem
 
@@ -40,83 +48,126 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global **Database-as-a-Service (DBaaS) and cloud database** sector is estimated at **$27B–$43B in 2026** (up from ~$24B–$35B in 2025, growing at ~12%–20% CAGR), propelled by cloud-native SaaS, serverless scale-to-zero, and AI/agentic workloads. The market is **moderately fragmented**: hyperscalers (AWS, Microsoft Azure, Oracle) capture the largest share of enterprise spend, while specialized cloud-native and open-source-backed vendors (Supabase, CockroachDB, PingCAP/TiDB, Neon, YugabyteDB, PlanetScale) compete fiercely on developer experience, serverless economics, and multi-region/sharding capabilities rather than a single winner-take-all outcome.
+
+## ☁️ SaaS/Hosted Platforms
+
+| Platform | Isolation & Architecture | Best For | Starting Tier Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| ## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Multitenant-Database-Architecture**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with fellow database architects and SaaS builders
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+--- | ## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Multitenant-Database-Architecture**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with fellow database architects and SaaS builders
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+--- | ## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Multitenant-Database-Architecture**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with fellow database architects and SaaS builders
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+--- | ## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Multitenant-Database-Architecture**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with fellow database architects and SaaS builders
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+--- | ## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Multitenant-Database-Architecture**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with fellow database architects and SaaS builders
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+--- | ## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Multitenant-Database-Architecture**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with fellow database architects and SaaS builders
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+--- |
+| **[Citus on Azure (Azure Cosmos DB for PostgreSQL)](https://www.citusdata.com/)** | Managed Citus extension sharding by `tenant_id`; single-node to multi-node online shard rebalancing, global read replicas, managed PgBouncer. | B2B SaaS wanting Postgres with tenant-based sharding and managed operations. | Pay-as-you-go hourly compute (Burstable / General Purpose vCores) + per-GiB/month storage (note: on retirement path in favor of Azure Database for PostgreSQL Elastic Clusters). | No permanent free tier on Cosmos DB for PostgreSQL; new Azure accounts get a 12-month free grant on Azure Database for PostgreSQL Flexible Server (B1MS burstable + 32 GB storage) + $200 30-day credit. | ~$3T+ market cap / ~$245B+ annual revenue (Microsoft) |
+| **[Amazon Aurora PostgreSQL](https://aws.amazon.com/rds/aurora/)** | Managed PostgreSQL with documented pool (shared instance + RLS), bridged, and silo (instance-per-tenant) models. | AWS-native teams wanting a documented decision framework across isolation models. | Serverless v2 starts at **$0.12/ACU-hour** (Aurora Standard) + storage + $0.20 per million I/Os (or **$0.156/ACU-hour** I/O-Optimized). | AWS Free Plan: up to **4 ACUs** and **1 GiB storage** per cluster (max 2 clusters/instances) for up to 6 months + up to **$200 AWS credits** (12 months). | ~$2T+ market cap / ~$638B+ annual revenue (Amazon) |
+| **[Oracle Multitenant (CDB/PDB)](https://docs.oracle.com/en/database/oracle/oracle-database/)** | Multitenant container database (CDB) hosting pluggable databases (PDBs) with separate data files and service names. | Oracle-centric enterprises wanting database-level isolation with consolidated administration. | Autonomous Database starts at **$0.0807/ECPU-hour** (BYOL, 2 ECPU min) or **$0.336/ECPU-hour** (License Included) + storage. | **Always Free**: 2 Autonomous DB instances, **20 GB storage** each, 1 OCPU/ECPU equiv., max 30 sessions; plus **$300 / 30-day** trial credits. | ~$400B+ market cap / ~$53B+ annual revenue (Oracle) |
+| **[Supabase](https://supabase.com/)** | Tiered isolation: Free/Pro use RLS in shared RDS; Team uses dedicated schema isolation; Enterprise uses dedicated DB/on-prem. | Teams wanting a Firebase-alternative with a documented path from pooled to dedicated isolation. | **Pro**: **$25/month** per org (includes $10 compute credits); **Team**: **$599/month**. | **Free Forever**: **$0/mo**, up to 2 active projects, **500 MB** DB, **50,000 MAUs**, 1 GB file storage, 5 GB egress, 500K Edge Function invocations/mo (pauses after 7 days inactivity). | ~$10.5B valuation / ~$150M–$395M est. ARR |
+| **[CockroachDB Cloud](https://www.cockroachlabs.com/)** | Isolated virtual clusters on shared physical infrastructure (Basic/Standard) with sub-second cold starts and scale-to-zero; Advanced for dedicated. | Globally distributed applications wanting elastic multi-tenant SQL with strong isolation guarantees. | **Standard**: starts at **$0.18/hour** for 2 vCPUs (~$0.092/vCPU-hr) + storage; **Advanced**: **$0.60/hour** for 4 vCPUs. | **Basic (Free Forever)**: **$0/mo** with **50M Request Units (RUs)** and **10 GiB storage** per month; plus **$400 / 30-day** trial credits for paid tiers. | ~$5B valuation / ~$150M+ est. revenue (Cockroach Labs) |
+| **[TiDB](https://www.pingcap.com/)** | Schema-per-tenant (DB-per-tenant) and shared-schema in one cluster; Placement Policies isolate storage, Resource Groups cap CPU. | Teams wanting both isolation models in one engine with storage and compute controls. | **TiDB Cloud Essential**: starts at **$400/month**; **Premium**: **$1,800/month** (Starter overages from $0.20/GiB-mo row storage, $0.10/M RUs). | **Starter (Free Forever)**: **$0/mo** across up to 5 instances, **25 GiB** row storage, **25 GiB** columnar storage, and **250M RUs/month** total. | ~$3B valuation / ~$13M–$70M+ est. revenue (PingCAP) |
+| **[YugabyteDB AMP](https://www.yugabyte.com/)** | Serverless, scale-to-zero multitenant Postgres operated by built-in agents; per-workload CPU caps and server-side Connection Manager. | Agentic AI workloads with bursty, frequently idle databases needing scale-to-zero. | **YugabyteDB Aeon Standard**: starts at **$125/vCPU-month** (~$0.17–$0.25/hr); **Professional**: **$167/vCPU-month** + ~$0.10/GB-mo storage. | **Serverless Free Tier**: **$0/mo** supporting up to **2 vCPUs** for isolated DBs and zero-copy branching; plus limited-time trial credits for multi-region clusters. | ~$1.3B valuation / ~$45M–$112M est. revenue (Yugabyte) |
+| **[Neon](https://neon.com/)** | Serverless Postgres with per-tenant project provisioning via API, scale-to-zero compute, and PgBouncer pooling (10,000 connections). | SaaS platforms wanting isolated per-tenant databases without operating the control plane. | **Launch**: **$0.106/CU-hour** compute + **$0.35/GB-month** storage (no monthly minimum); **Scale**: **$0.222/CU-hour**. | **Free Forever**: **$0/mo**, up to **100 projects**, **1 GB** storage/project (20 GB total), **100 CU-hours/mo** per project, 5 GB egress, 6-hr history. | Acquired by Databricks for **$1B** / ~$8M–$22.5M est. revenue |
+| **[PlanetScale](https://planetscale.com/)** | Multi-tenant Vitess, Neki, and Postgres with 22 cluster sizes, fractional vCPU allocation, and horizontal/vertical sharding. | Teams wanting MySQL-compatible or Postgres sharding with branching workflows. | **Single-Node Postgres (PS-5)**: **$5/month**; **HA Postgres (PS-5 HA)**: **$15/month**; **Vitess**: **$39/month** (10 GB storage included). | **No free tier** (Hobby tier retired); paid plans start at **$5/month** with **10 GB** network-attached storage included. | ~$105M total funding / ~$15M est. ARR |
 
 
 
-- **[Oracle Multitenant (CDB/PDB)](https://docs.oracle.com/en/database/oracle/oracle-database/)**  
+## 🛠️ Open-Source GitHub Projects
 
-  **The only supported architecture in Oracle Database 21c+**—a multitenant container database (CDB) hosts many pluggable databases (PDBs) . **Creation paths**: `CREATE PLUGGABLE DATABASE` from seed, clone an existing PDB, plug an unplugged PDB via XML, or create a proxy PDB referencing another . **Isolation**: each PDB has its own data files and service name; namespace collisions are possible on the listener if two PDBs share a service name . **Best for**: Oracle-centric enterprises wanting database-level isolation with consolidated administration.
+- **[Supabase](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+  **Open-source Firebase alternative built on PostgreSQL**—supports pooled multitenancy via Row-Level Security (RLS) with `auth.uid()` and `tenant_id` JWT claims, plus self-hostable Docker/Kubernetes deployments. **Best for**: teams wanting a full-stack Postgres backend with built-in auth, storage, and RLS-based tenant isolation.
 
+- **[TiDB (open source)](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+  **Both isolation models in one cluster**—schema-per-tenant (database-per-tenant in TiDB terms) and shared schema with `tenant_id` filtering. **Placement Policies** isolate storage per tenant; **Resource Groups** cap CPU. **Shared schema caveat**: TiDB has **no row-level security**—isolation is enforced in application queries and views. **Best for**: teams wanting MySQL-compatible distributed SQL with per-tenant storage and compute isolation.
 
+- **[CockroachDB (open source)](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+  **Distributed, survivable SQL database**—supports multi-region data domiciling, row-level geo-partitioning, and strong serializable isolation for multi-tenant SaaS workloads. **Best for**: globally distributed applications needing active-active resilience and strict consistency.
 
-- **[Neon](https://neon.com/)**  
+- **[Neon (open source)](https://github.com/neondatabase/neon)** [![GitHub stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
+  **Serverless PostgreSQL separating storage and compute**—enables instant database branching, scale-to-zero compute, and lightweight per-tenant database provisioning. **Best for**: teams building serverless Postgres platforms with copy-on-write branching and rapid tenant provisioning.
 
-  **Serverless Postgres with per-tenant project provisioning**—your backend calls the Neon API at sign-up to create a project for each user . **Isolation**: each project is an isolated Postgres database with its own connection string; Neon recommends **one project per tenant** over a branch per user for separate instant restore, compute settings, and deletion . **Scale-to-zero**: idle projects suspend compute—you pay CU-hours only for active users, storage still bills . **Plan limits**: 100 projects on Free/Launch, 1,000 on Scale (increasable) . **Connection pooling**: up to 10,000 pooled connections per compute via PgBouncer . **Best for**: SaaS platforms wanting isolated per-tenant databases without operating the control plane.
+- **[Vitess](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+  **Database clustering system for horizontal scaling of MySQL**—powers PlanetScale and large-scale multi-tenant SaaS workloads with transparent sharding, connection pooling, and online schema changes. **Best for**: high-throughput MySQL workloads requiring horizontal sharding by tenant key.
 
+- **[Citus](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+  **PostgreSQL extension** (not a fork) that **shards tables by `tenant_id`**—the natural dimension for B2B SaaS. **Scale**: start single-node, add nodes online with **zero downtime**; **online shard rebalancer**. **Performance**: **20×–300× faster** parallelized queries via parallelism and columnar compression. **Best for**: B2B SaaS wanting tenant-based sharding on standard Postgres—accepting extension management.
 
-
-- **[PlanetScale](https://planetscale.com/)**  
-
-  **Multi-tenant Vitess, Neki, and Postgres**—Base plan is self-serve with **22 cluster sizes**, **multi-tenant deployment**, and **fractional vCPU allocation** on some tiers . **Sharding**: horizontal sharding included on Vitess and Neki; Postgres horizontal sharding only in Neki; vertical sharding included on all . **Storage**: 10 GB included per branch; network-attached storage billed at $0.50/GB for non-HA, $1.50/GB for HA production branches . **Best for**: teams wanting MySQL-compatible sharding with branching workflows.
-
-
-
-- **[Supabase](https://supabase.com/)**  
-
-  **Tiered isolation by customer segment**: **Free** ($0, 50K MAU) and **Pro** ($25, 100K MAU) use **RLS in shared RDS**—thousands of tenants on the same database . **Team** ($599, unlimited MAU) graduates to **dedicated schema isolation**; **Enterprise** (custom) moves to **dedicated database or on-premise** . **User isolation**: `auth.uid()` and `tenant_id` in JWT . **Best for**: teams wanting a Firebase-alternative with a documented path from pooled to dedicated isolation.
-
-
-
-- **[CockroachDB Cloud](https://www.cockroachlabs.com/)**  
-
-  **Three tiers**: **Basic** and **Standard** are **multi-tenant offerings**; **Advanced** provides **dedicated resources** . **Architecture**: Basic/Standard run each tenant in an **isolated virtual cluster** on shared physical infrastructure—enabling **sub-second cold starts**, **automatic scale-to-zero**, **multi-region operation**, and **strong isolation** preventing noisy neighbors . **Best for**: globally distributed applications wanting elastic multi-tenant SQL with strong isolation guarantees.
-
-
-
-- **[Citus on Azure (Azure Cosmos DB for PostgreSQL)](https://www.citusdata.com/)**  
-
-  **Managed Citus**—Postgres extension for **sharding by `tenant_id`** . **Scale**: start with a single node, add nodes online with **zero application downtime**; **online shard rebalancer** redistributes shards non-blocking . **Performance**: parallelized queries **20×–300× faster** through parallelism and columnar compression . **Global read replicas** for low-latency reads and DR; **managed PgBouncer** . **Best for**: B2B SaaS wanting Postgres with tenant-based sharding and managed operations.
-
-
-
-- **[TiDB](https://www.pingcap.com/)**  
-
-  **Schema-per-tenant and shared-schema within one cluster**—in TiDB, schema and database are the same object, so schema-per-tenant means **database-per-tenant** . **Isolation tools**: **Placement Policies** isolate storage per tenant database (dedicated TiKV nodes); **Resource Groups** cap CPU per tenant user . **Shared schema**: no row-level security—isolation lives in application queries; lead primary keys and indexes with `tenant_id` so rows sit together in TiKV key space . **Best for**: teams wanting both isolation models in one engine with storage and compute controls.
-
-
-
-- **[YugabyteDB AMP](https://www.yugabyte.com/)**  
-
-  **Agentic Multitenant Postgres**—serverless, **scale-to-zero**, multitenant PostgreSQL operated by agents . **Fleet management**: spin up **hundreds of isolated databases in seconds**, group into shared pools with quotas . **Resource governance**: **per-workload CPU caps** available now—RAM, storage, and network caps on roadmap; a runaway query can't consume another workload's CPU . **Built-in agents**: Architect (setup), Voyager (migrations), Perf Advisor (tuning), Nexus (integrations) . **Connection Manager**: server-side pooler multiplexing thousands of clients onto a small backend pool—no external PgBouncer . **Best for**: agentic AI workloads with bursty, frequently idle databases needing scale-to-zero.
-
-
-
-- **[Amazon Aurora PostgreSQL](https://aws.amazon.com/rds/aurora/)**  
-
-  **Managed PostgreSQL** with **pool, bridged, and silo** partitioning models documented in AWS Prescriptive Guidance . **Silo model**: provision a PostgreSQL instance per tenant—**eliminates noisy neighbors**, provides strict security and regulatory isolation, but **4–10× cost** of pooled and complicates centralized monitoring . **Pool model**: single instance with **RLS**—most cost-effective and simplest onboarding, but noisy neighbors cannot be completely eliminated . **Best for**: AWS-native teams wanting a documented decision framework across isolation models.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Citus](https://github.com/citusdata/citus)**  
-
-  **PostgreSQL extension** (not a fork) that **shards tables by `tenant_id`**—the natural dimension for B2B SaaS . **Scale**: start single-node, add nodes online with **zero downtime**; **online shard rebalancer** . **Performance**: **20×–300× faster** parallelized queries via parallelism and columnar compression . **Best for**: B2B SaaS wanting tenant-based sharding on standard Postgres—accepting extension management.
-
-
-
-- **[TiDB (open source)](https://github.com/pingcap/tidb)**  
-
-  **Both isolation models in one cluster**—schema-per-tenant (database-per-tenant in TiDB terms) and shared schema with `tenant_id` filtering . **Placement Policies** isolate storage per tenant; **Resource Groups** cap CPU . **Shared schema caveat**: TiDB has **no row-level security**—isolation is enforced in application queries and views . **Best for**: teams wanting MySQL-compatible distributed SQL with per-tenant storage and compute isolation.
-
-
-
-- **[YugabyteDB (open source)](https://github.com/yugabyte/yugabyte-db)**  
-
-  **Distributed SQL with PostgreSQL compatibility**—AMP builds serverless multitenancy on top with scale-to-zero and fleet management . **Best for**: teams wanting open-source distributed SQL with a path to agent-operated multitenant fleets.
+- **[YugabyteDB (open source)](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+  **Distributed SQL with PostgreSQL compatibility**—AMP builds serverless multitenancy on top with scale-to-zero and fleet management. **Best for**: teams wanting open-source distributed SQL with a path to agent-operated multitenant fleets.
 
 
 
@@ -167,6 +218,19 @@ Star the repo if you find it useful!
 - **Oracle Multitenant is the only supported architecture in 21c+**: PDBs are created from seed, cloned, plugged via XML, or proxied—service-name collisions on the listener are possible if two PDBs share a name .
 
 
+
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Multitenant-Database-Architecture&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Multitenant-Database-Architecture**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with fellow database architects and SaaS builders
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
 
 ---
 
