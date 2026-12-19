@@ -148,25 +148,25 @@ Thank you for exploring **Awesome-Multitenant-Database-Architecture**! 🙏 If y
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Supabase](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   **Open-source Firebase alternative built on PostgreSQL**—supports pooled multitenancy via Row-Level Security (RLS) with `auth.uid()` and `tenant_id` JWT claims, plus self-hostable Docker/Kubernetes deployments. **Best for**: teams wanting a full-stack Postgres backend with built-in auth, storage, and RLS-based tenant isolation.
 
-- **[TiDB (open source)](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+- **[TiDB (open source)](https://github.com/pingcap/tidb)** [![GitHub_Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
   **Both isolation models in one cluster**—schema-per-tenant (database-per-tenant in TiDB terms) and shared schema with `tenant_id` filtering. **Placement Policies** isolate storage per tenant; **Resource Groups** cap CPU. **Shared schema caveat**: TiDB has **no row-level security**—isolation is enforced in application queries and views. **Best for**: teams wanting MySQL-compatible distributed SQL with per-tenant storage and compute isolation.
 
-- **[CockroachDB (open source)](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+- **[CockroachDB (open source)](https://github.com/cockroachdb/cockroach)** [![GitHub_Stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   **Distributed, survivable SQL database**—supports multi-region data domiciling, row-level geo-partitioning, and strong serializable isolation for multi-tenant SaaS workloads. **Best for**: globally distributed applications needing active-active resilience and strict consistency.
 
-- **[Neon (open source)](https://github.com/neondatabase/neon)** [![GitHub stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
+- **[Neon (open source)](https://github.com/neondatabase/neon)** [![GitHub_Stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
   **Serverless PostgreSQL separating storage and compute**—enables instant database branching, scale-to-zero compute, and lightweight per-tenant database provisioning. **Best for**: teams building serverless Postgres platforms with copy-on-write branching and rapid tenant provisioning.
 
-- **[Vitess](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   **Database clustering system for horizontal scaling of MySQL**—powers PlanetScale and large-scale multi-tenant SaaS workloads with transparent sharding, connection pooling, and online schema changes. **Best for**: high-throughput MySQL workloads requiring horizontal sharding by tenant key.
 
-- **[Citus](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+- **[Citus](https://github.com/citusdata/citus)** [![GitHub_Stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
   **PostgreSQL extension** (not a fork) that **shards tables by `tenant_id`**—the natural dimension for B2B SaaS. **Scale**: start single-node, add nodes online with **zero downtime**; **online shard rebalancer**. **Performance**: **20×–300× faster** parallelized queries via parallelism and columnar compression. **Best for**: B2B SaaS wanting tenant-based sharding on standard Postgres—accepting extension management.
 
-- **[YugabyteDB (open source)](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+- **[YugabyteDB (open source)](https://github.com/yugabyte/yugabyte-db)** [![GitHub_Stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
   **Distributed SQL with PostgreSQL compatibility**—AMP builds serverless multitenancy on top with scale-to-zero and fleet management. **Best for**: teams wanting open-source distributed SQL with a path to agent-operated multitenant fleets.
 
 
